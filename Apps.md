@@ -1,0 +1,1 @@
+The apps section works with simple commands like os.system() but if you combine them all you can make a shortcut senter like this!
